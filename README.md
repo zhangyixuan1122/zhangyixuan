@@ -19,6 +19,10 @@
 - [zyxlab](https://github.com/zhangyixuan1122/zyxlab)：个人技术档案索引
 - [zhangyixuan.xyz](https://github.com/zhangyixuan1122/zhangyixuan.xyz)：个人官网源代码
 
+## 公开报道与来源
+
+[查看学校公众号、新闻报道与公开名单 →](https://github.com/zhangyixuan1122/zhangyixuan/blob/main/MEDIA.md)
+
 ## 公开边界
 
 本主页只链接经本人确认适合公开展示的内容；不发布未公开代码、内部资料、个人联系方式或其他敏感信息。
