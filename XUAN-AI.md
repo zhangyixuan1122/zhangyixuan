@@ -20,5 +20,12 @@
 2. 对照商城商品页确认开通方式、订阅期限和续费条件。
 3. 付款前查看价格及适用的售后规则。如有疑问，通过商城公示的客服入口确认。
 
+## 购买与使用指南
+
+- 按写作、学习、编程与团队协作比较方案。 [AI 会员怎么选](./xuan-ai/ai-membership-guide.md)
+- 核对版本、到期日和付款渠道。 [AI 会员续费检查清单](./xuan-ai/renewal-checklist.md)
+- 区分个人邮箱、企业域名邮箱与迁移需求。 [Gmail 与 Google Workspace 选用指南](./xuan-ai/google-email-guide.md)
+- 按订单状态准备查询信息。 [商城订单与售后咨询指南](./xuan-ai/order-support-guide.md)
+
 [查看商城方案](https://xuan-ai.xyz/)  
 Your Trusted AI Partner
