@@ -2,7 +2,7 @@
 
 > **ZYX Lab · AI × 航空航天 × 智能系统**
 
-[个人官网](https://zhangyixuan.xyz) · [项目档案](https://zhangyixuan.xyz/projects/) · [荣誉记录](https://zhangyixuan.xyz/awards/)
+[个人官网](https://zhangyixuan.xyz) · [项目档案](https://zhangyixuan.xyz/projects/) · [荣誉记录](https://zhangyixuan.xyz/awards/) · [XUAN AI 商城](./XUAN-AI.md)
 
 ## 个人定位
 
