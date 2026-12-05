@@ -22,10 +22,19 @@
 
 ## 购买与使用指南
 
+- 按发布日期查看新指南。 [每日文章](./xuan-ai/daily/index.md)
 - 按写作、学习、编程与团队协作比较方案。 [AI 会员怎么选](./xuan-ai/ai-membership-guide.md)
 - 核对版本、到期日和付款渠道。 [AI 会员续费检查清单](./xuan-ai/renewal-checklist.md)
 - 区分个人邮箱、企业域名邮箱与迁移需求。 [Gmail 与 Google Workspace 选用指南](./xuan-ai/google-email-guide.md)
 - 按订单状态准备查询信息。 [商城订单与售后咨询指南](./xuan-ai/order-support-guide.md)
+
+## 最近更新
+
+**2026-12-05**
+
+- [AI 会员选月付还是年付](./xuan-ai/daily/2026-12-05/monthly-or-annual-ai-membership.md)
+- [换渠道续订 ChatGPT 前，先排查重复扣费](./xuan-ai/daily/2026-12-05/chatgpt-billing-channel-check.md)
+- [企业邮箱怎么分配个人地址、别名和协作收件箱](./xuan-ai/daily/2026-12-05/workspace-email-address-planning.md)
 
 [查看商城方案](https://xuan-ai.xyz/)  
 Your Trusted AI Partner
