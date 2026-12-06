@@ -18,4 +18,4 @@
 - 需要付费使用 API 时，到对应的 API 组织核对账单设置与用量。API 费用随所用模型和功能变化。
 - 同时使用两者时，预算表中分别记录 ChatGPT 订阅和 API 用量。收到一笔扣费，先确认它属于哪个产品和账单账户。 [OpenAI 账单说明](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform)
 
-如果需求主要发生在聊天界面，可以带着前两项常用任务比较会员方案。 [查看 XUAN AI 商城](https://xuan-ai.xyz/)
+如果需求主要发生在聊天界面，可以带上自己最常做的两项任务比较会员方案。 [查看 XUAN AI 商城](https://xuan-ai.xyz/)
