@@ -30,11 +30,11 @@
 
 ## 最近更新
 
-**2026-12-05**
+**2026-12-06**
 
-- [AI 会员选月付还是年付](./xuan-ai/daily/2026-12-05/monthly-or-annual-ai-membership.md)
-- [换渠道续订 ChatGPT 前，先排查重复扣费](./xuan-ai/daily/2026-12-05/chatgpt-billing-channel-check.md)
-- [企业邮箱怎么分配个人地址、别名和协作收件箱](./xuan-ai/daily/2026-12-05/workspace-email-address-planning.md)
+- [ChatGPT 会员和 OpenAI API 怎么选](./xuan-ai/daily/2026-12-06/chatgpt-membership-or-api.md)
+- [AI 会员要不要续费，用上个账期的记录决定](./xuan-ai/daily/2026-12-06/ai-membership-renewal-usage-review.md)
+- [迁移到 Google Workspace 后，怎么验收企业邮箱](./xuan-ai/daily/2026-12-06/google-workspace-mail-migration-checks.md)
 
 [查看商城方案](https://xuan-ai.xyz/)  
 Your Trusted AI Partner
