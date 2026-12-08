@@ -4,6 +4,12 @@ AI 会员选购、续费、企业邮箱和商城订单咨询的实用指南。
 
 [返回 XUAN AI 商城介绍](../../XUAN-AI.md)
 
+## 2026-12-08
+
+- [用 AI 做 PDF 摘要，买会员前先试这三类文件](./2026-12-08/pdf-summary-membership-check.md)
+- [付款后找不到商城订单，怎么用回执核对](./2026-12-08/find-order-after-payment.md)
+- [换手机号前，先检查 Google 账号的恢复方式](./2026-12-08/google-recovery-before-phone-change.md)
+
 ## 2026-12-07
 
 - [几个人一起用 AI，团队席位怎么规划](./2026-12-07/ai-team-seats-checklist.md)
