@@ -30,11 +30,11 @@
 
 ## 最近更新
 
-**2026-12-08**
+**2026-12-09**
 
-- [用 AI 做 PDF 摘要，买会员前先试这三类文件](./xuan-ai/daily/2026-12-08/pdf-summary-membership-check.md)
-- [付款后找不到商城订单，怎么用回执核对](./xuan-ai/daily/2026-12-08/find-order-after-payment.md)
-- [换手机号前，先检查 Google 账号的恢复方式](./xuan-ai/daily/2026-12-08/google-recovery-before-phone-change.md)
+- [Claude 提示达到限制，先分清用量和对话长度](./xuan-ai/daily/2026-12-09/claude-usage-and-length-limits.md)
+- [ChatGPT 订阅的账单凭证去哪里找](./xuan-ai/daily/2026-12-09/chatgpt-invoice-and-receipt-records.md)
+- [开通 Google Workspace 前，怎么准备企业域名验证](./xuan-ai/daily/2026-12-09/workspace-domain-verification-prep.md)
 
 [查看商城方案](https://xuan-ai.xyz/)  
 Your Trusted AI Partner
