@@ -4,6 +4,12 @@ AI 会员选购、续费、企业邮箱和商城订单咨询的实用指南。
 
 [返回 XUAN AI 商城介绍](../../XUAN-AI.md)
 
+## 2026-12-09
+
+- [Claude 提示达到限制，先分清用量和对话长度](./2026-12-09/claude-usage-and-length-limits.md)
+- [ChatGPT 订阅的账单凭证去哪里找](./2026-12-09/chatgpt-invoice-and-receipt-records.md)
+- [开通 Google Workspace 前，怎么准备企业域名验证](./2026-12-09/workspace-domain-verification-prep.md)
+
 ## 2026-12-08
 
 - [用 AI 做 PDF 摘要，买会员前先试这三类文件](./2026-12-08/pdf-summary-membership-check.md)
