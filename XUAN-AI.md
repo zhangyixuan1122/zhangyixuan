@@ -30,11 +30,11 @@
 
 ## 最近更新
 
-**2026-12-09**
+**2026-12-13**
 
-- [Claude 提示达到限制，先分清用量和对话长度](./xuan-ai/daily/2026-12-09/claude-usage-and-length-limits.md)
-- [ChatGPT 订阅的账单凭证去哪里找](./xuan-ai/daily/2026-12-09/chatgpt-invoice-and-receipt-records.md)
-- [开通 Google Workspace 前，怎么准备企业域名验证](./xuan-ai/daily/2026-12-09/workspace-domain-verification-prep.md)
+- [用 Gemini 办公前，先确认用个人还是组织账号](./xuan-ai/daily/2026-12-13/gemini-personal-or-work-account.md)
+- [AI 会员有首期优惠，怎么比较后续续费费用](./xuan-ai/daily/2026-12-13/compare-intro-and-renewal-prices.md)
+- [用 Gmail 标签和筛选规则整理订单邮件](./xuan-ai/daily/2026-12-13/gmail-order-email-filters.md)
 
 [查看商城方案](https://xuan-ai.xyz/)  
 Your Trusted AI Partner
