@@ -4,6 +4,12 @@ AI 会员选购、续费、企业邮箱和商城订单咨询的实用指南。
 
 [返回 XUAN AI 商城介绍](../../XUAN-AI.md)
 
+## 2026-12-13
+
+- [用 Gemini 办公前，先确认用个人还是组织账号](./2026-12-13/gemini-personal-or-work-account.md)
+- [AI 会员有首期优惠，怎么比较后续续费费用](./2026-12-13/compare-intro-and-renewal-prices.md)
+- [用 Gmail 标签和筛选规则整理订单邮件](./2026-12-13/gmail-order-email-filters.md)
+
 ## 2026-12-09
 
 - [Claude 提示达到限制，先分清用量和对话长度](./2026-12-09/claude-usage-and-length-limits.md)
