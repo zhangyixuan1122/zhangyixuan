@@ -4,6 +4,12 @@ AI 会员选购、续费、企业邮箱和商城订单咨询的实用指南。
 
 [返回 XUAN AI 商城介绍](../../XUAN-AI.md)
 
+## 2026-12-14
+
+- [ChatGPT 用项目还是普通聊天，按任务周期来选](./2026-12-14/chatgpt-project-or-regular-chat.md)
+- [收到可疑的 AI 续费通知，怎么核实真伪](./2026-12-14/verify-suspicious-renewal-notice.md)
+- [让同事代管 Gmail 前，先核对这三项权限](./2026-12-14/gmail-delegation-access-checklist.md)
+
 ## 2026-12-13
 
 - [用 Gemini 办公前，先确认用个人还是组织账号](./2026-12-13/gemini-personal-or-work-account.md)
