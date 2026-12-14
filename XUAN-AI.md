@@ -30,11 +30,11 @@
 
 ## 最近更新
 
-**2026-12-13**
+**2026-12-14**
 
-- [用 Gemini 办公前，先确认用个人还是组织账号](./xuan-ai/daily/2026-12-13/gemini-personal-or-work-account.md)
-- [AI 会员有首期优惠，怎么比较后续续费费用](./xuan-ai/daily/2026-12-13/compare-intro-and-renewal-prices.md)
-- [用 Gmail 标签和筛选规则整理订单邮件](./xuan-ai/daily/2026-12-13/gmail-order-email-filters.md)
+- [ChatGPT 用项目还是普通聊天，按任务周期来选](./xuan-ai/daily/2026-12-14/chatgpt-project-or-regular-chat.md)
+- [收到可疑的 AI 续费通知，怎么核实真伪](./xuan-ai/daily/2026-12-14/verify-suspicious-renewal-notice.md)
+- [让同事代管 Gmail 前，先核对这三项权限](./xuan-ai/daily/2026-12-14/gmail-delegation-access-checklist.md)
 
 [查看商城方案](https://xuan-ai.xyz/)  
 Your Trusted AI Partner
