@@ -4,6 +4,12 @@ AI 会员选购、续费、企业邮箱和商城订单咨询的实用指南。
 
 [返回 XUAN AI 商城介绍](../../XUAN-AI.md)
 
+## 2026-12-17
+
+- [买 AI 会员做表格分析，先用这三项核对结果](./2026-12-17/check-ai-spreadsheet-analysis.md)
+- [调整 ChatGPT 订阅前，怎样保存自己需要的聊天记录](./2026-12-17/export-chatgpt-data-before-plan-change.md)
+- [Gmail 外出自动回复，先定日期和接手人](./2026-12-17/gmail-out-of-office-reply-checklist.md)
+
 ## 2026-12-14
 
 - [ChatGPT 用项目还是普通聊天，按任务周期来选](./2026-12-14/chatgpt-project-or-regular-chat.md)
