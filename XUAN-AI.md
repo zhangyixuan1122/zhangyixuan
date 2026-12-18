@@ -30,11 +30,11 @@
 
 ## 最近更新
 
-**2026-12-17**
+**2026-12-18**
 
-- [买 AI 会员做表格分析，先用这三项核对结果](./xuan-ai/daily/2026-12-17/check-ai-spreadsheet-analysis.md)
-- [调整 ChatGPT 订阅前，怎样保存自己需要的聊天记录](./xuan-ai/daily/2026-12-17/export-chatgpt-data-before-plan-change.md)
-- [Gmail 外出自动回复，先定日期和接手人](./xuan-ai/daily/2026-12-17/gmail-out-of-office-reply-checklist.md)
+- [ChatGPT 临时聊天适合哪些任务](./xuan-ai/daily/2026-12-18/chatgpt-temporary-chat-use-cases.md)
+- [AI 会员续费扣款失败，下一步先查什么](./xuan-ai/daily/2026-12-18/check-failed-membership-renewal.md)
+- [Gmail 提示空间不足，先查哪项服务占用最多](./xuan-ai/daily/2026-12-18/gmail-storage-check-priorities.md)
 
 [查看商城方案](https://xuan-ai.xyz/)  
 Your Trusted AI Partner
