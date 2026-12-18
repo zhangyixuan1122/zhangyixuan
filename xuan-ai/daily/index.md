@@ -4,6 +4,12 @@ AI 会员选购、续费、企业邮箱和商城订单咨询的实用指南。
 
 [返回 XUAN AI 商城介绍](../../XUAN-AI.md)
 
+## 2026-12-18
+
+- [ChatGPT 临时聊天适合哪些任务](./2026-12-18/chatgpt-temporary-chat-use-cases.md)
+- [AI 会员续费扣款失败，下一步先查什么](./2026-12-18/check-failed-membership-renewal.md)
+- [Gmail 提示空间不足，先查哪项服务占用最多](./2026-12-18/gmail-storage-check-priorities.md)
+
 ## 2026-12-17
 
 - [买 AI 会员做表格分析，先用这三项核对结果](./2026-12-17/check-ai-spreadsheet-analysis.md)
