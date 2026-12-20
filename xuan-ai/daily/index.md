@@ -4,6 +4,12 @@ AI 会员选购、续费、企业邮箱和商城订单咨询的实用指南。
 
 [返回 XUAN AI 商城介绍](../../XUAN-AI.md)
 
+## 2026-12-20
+
+- [用 ChatGPT 练口语或整理录音，分别该试什么](./2026-12-20/chatgpt-voice-or-audio-transcription.md)
+- [ChatGPT 下次续费前，怎么核对账单资料](./2026-12-20/chatgpt-billing-details-before-next-renewal.md)
+- [停用一款邮箱工具后，怎么检查 Google 账号授权](./2026-12-20/google-account-linked-app-review.md)
+
 ## 2026-12-18
 
 - [ChatGPT 临时聊天适合哪些任务](./2026-12-18/chatgpt-temporary-chat-use-cases.md)
