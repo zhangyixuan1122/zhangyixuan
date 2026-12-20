@@ -30,11 +30,11 @@
 
 ## 最近更新
 
-**2026-12-18**
+**2026-12-20**
 
-- [ChatGPT 临时聊天适合哪些任务](./xuan-ai/daily/2026-12-18/chatgpt-temporary-chat-use-cases.md)
-- [AI 会员续费扣款失败，下一步先查什么](./xuan-ai/daily/2026-12-18/check-failed-membership-renewal.md)
-- [Gmail 提示空间不足，先查哪项服务占用最多](./xuan-ai/daily/2026-12-18/gmail-storage-check-priorities.md)
+- [用 ChatGPT 练口语或整理录音，分别该试什么](./xuan-ai/daily/2026-12-20/chatgpt-voice-or-audio-transcription.md)
+- [ChatGPT 下次续费前，怎么核对账单资料](./xuan-ai/daily/2026-12-20/chatgpt-billing-details-before-next-renewal.md)
+- [停用一款邮箱工具后，怎么检查 Google 账号授权](./xuan-ai/daily/2026-12-20/google-account-linked-app-review.md)
 
 [查看商城方案](https://xuan-ai.xyz/)  
 Your Trusted AI Partner
