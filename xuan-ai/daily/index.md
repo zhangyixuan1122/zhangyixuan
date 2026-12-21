@@ -4,6 +4,12 @@ AI 会员选购、续费、企业邮箱和商城订单咨询的实用指南。
 
 [返回 XUAN AI 商城介绍](../../XUAN-AI.md)
 
+## 2026-12-21
+
+- [转发 ChatGPT 共享链接前，先看预览和访问范围](./2026-12-21/review-chatgpt-shared-link.md)
+- [取消 Claude 续费后，怎么确认停扣与权益到期日](./2026-12-21/confirm-claude-cancellation-and-expiry.md)
+- [用 Gmail 定时发信，怎样核对时区和发送状态](./2026-12-21/gmail-schedule-send-time-zone-check.md)
+
 ## 2026-12-20
 
 - [用 ChatGPT 练口语或整理录音，分别该试什么](./2026-12-20/chatgpt-voice-or-audio-transcription.md)
