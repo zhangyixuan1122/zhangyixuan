@@ -30,11 +30,11 @@
 
 ## 最近更新
 
-**2026-12-20**
+**2026-12-21**
 
-- [用 ChatGPT 练口语或整理录音，分别该试什么](./xuan-ai/daily/2026-12-20/chatgpt-voice-or-audio-transcription.md)
-- [ChatGPT 下次续费前，怎么核对账单资料](./xuan-ai/daily/2026-12-20/chatgpt-billing-details-before-next-renewal.md)
-- [停用一款邮箱工具后，怎么检查 Google 账号授权](./xuan-ai/daily/2026-12-20/google-account-linked-app-review.md)
+- [转发 ChatGPT 共享链接前，先看预览和访问范围](./xuan-ai/daily/2026-12-21/review-chatgpt-shared-link.md)
+- [取消 Claude 续费后，怎么确认停扣与权益到期日](./xuan-ai/daily/2026-12-21/confirm-claude-cancellation-and-expiry.md)
+- [用 Gmail 定时发信，怎样核对时区和发送状态](./xuan-ai/daily/2026-12-21/gmail-schedule-send-time-zone-check.md)
 
 [查看商城方案](https://xuan-ai.xyz/)  
 Your Trusted AI Partner
