@@ -4,6 +4,12 @@ AI 会员选购、续费、企业邮箱和商城订单咨询的实用指南。
 
 [返回 XUAN AI 商城介绍](../../XUAN-AI.md)
 
+## 2026-12-23
+
+- [把 Gemini 回答导出到 Google 文档后，怎样交给同事校对](./2026-12-23/gemini-export-draft-to-google-docs.md)
+- [下错 AI 会员版本后，怎样提交订单变更咨询](./2026-12-23/request-change-after-wrong-membership-order.md)
+- [Gmail 发错邮件，怎样设置和使用撤消发送](./2026-12-23/gmail-undo-send-window-check.md)
+
 ## 2026-12-21
 
 - [转发 ChatGPT 共享链接前，先看预览和访问范围](./2026-12-21/review-chatgpt-shared-link.md)
