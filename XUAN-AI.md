@@ -30,11 +30,11 @@
 
 ## 最近更新
 
-**2026-12-21**
+**2026-12-23**
 
-- [转发 ChatGPT 共享链接前，先看预览和访问范围](./xuan-ai/daily/2026-12-21/review-chatgpt-shared-link.md)
-- [取消 Claude 续费后，怎么确认停扣与权益到期日](./xuan-ai/daily/2026-12-21/confirm-claude-cancellation-and-expiry.md)
-- [用 Gmail 定时发信，怎样核对时区和发送状态](./xuan-ai/daily/2026-12-21/gmail-schedule-send-time-zone-check.md)
+- [把 Gemini 回答导出到 Google 文档后，怎样交给同事校对](./xuan-ai/daily/2026-12-23/gemini-export-draft-to-google-docs.md)
+- [下错 AI 会员版本后，怎样提交订单变更咨询](./xuan-ai/daily/2026-12-23/request-change-after-wrong-membership-order.md)
+- [Gmail 发错邮件，怎样设置和使用撤消发送](./xuan-ai/daily/2026-12-23/gmail-undo-send-window-check.md)
 
 [查看商城方案](https://xuan-ai.xyz/)  
 Your Trusted AI Partner
