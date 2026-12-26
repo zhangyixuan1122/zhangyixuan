@@ -2,7 +2,7 @@
 
 > **ZYX Lab · AI × 航空航天 × 智能系统**
 
-[个人官网](https://zhangyixuan.xyz) · [项目档案](https://zhangyixuan.xyz/projects/) · [荣誉记录](https://zhangyixuan.xyz/awards/) · [XUAN AI 商城](./XUAN-AI.md)
+[GitHub 个人主页](https://github.com/zhangyixuan1122) · [个人官网](https://zhangyixuan.xyz) · [项目档案](https://zhangyixuan.xyz/projects/) · [荣誉记录](https://zhangyixuan.xyz/awards/) · [XUAN AI 商城](./XUAN-AI.md)
 
 ## 个人定位
 
@@ -13,6 +13,10 @@
 《面向月球/火星基地的AI资源管家系统》：面向未来深空基地资源受限场景的智能资源管理探索。张译轩担任**项目主要负责人、第一作者**。公开信息以官网项目页与可核验报道为准。
 
 ## ZYX Lab 公开仓库
+
+- [ThinkBridge｜AI 私人导师与共同推理协议](https://github.com/zhangyixuan1122/ThinkBridge)：教育公平、独立迁移检测与可核查的本地演示
+- [智材学伴｜AI 材料科学教育](https://github.com/zhangyixuan1122/AI-Materials-Education)：全球 AI+材料创新应用大赛公开项目档案
+- [创新成果与竞赛经历](https://github.com/zhangyixuan1122/innovation-portfolio)：荣誉、参赛经历和公开来源索引
 
 - [ai-resource-manager](https://github.com/zhangyixuan1122/ai-resource-manager)：AI 资源管家系统公开项目档案
 - [lunar-mars-habitat-ai](https://github.com/zhangyixuan1122/lunar-mars-habitat-ai)：月球/火星基地 AI 场景说明
